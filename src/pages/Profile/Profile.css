@@ -1,0 +1,48 @@
+.Prof {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    color: #fff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .Prof h1 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  }
+  
+  .Prof a {
+    text-decoration: none;
+    margin: 10px 0;
+  }
+  
+  .Prof button {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    width: 200px;
+  }
+  
+  .Prof button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+  }
+  
+  .Prof button:active {
+    transform: scale(0.98);
+    background: linear-gradient(135deg, #ff6a00, #ee0979);
+  }
+  

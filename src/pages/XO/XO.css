@@ -1,0 +1,105 @@
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 8px;
+  justify-content: center;
+  align-items: center;
+  margin: 30px auto;
+  padding: 20px;
+  background: #1e1e2f;
+  border-radius: 15px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.5);
+  width: max-content;
+  text-align: center;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background: #2d2d44;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.box:hover {
+  background: #3a3a5e;
+  transform: scale(1.05);
+}
+
+.win {
+  background: #00e676 !important; /* highlight winning cells */
+  color: #000;
+}
+
+.nm {
+  grid-column: span 3;
+  margin-top: 20px;
+  font-size: 1.4rem;
+  color: #00bcd4;
+}
+
+.res {
+  margin-top: 20px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #ff5252;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.res:hover {
+  background: #d32f2f;
+  transform: scale(1.05);
+}
+
+ol {
+  grid-column: span 3;
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.move {
+  margin: 6px 0;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #3a86ff;
+  color: #fff;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.move:hover {
+  background: #265dbe;
+  transform: scale(1.05);
+}
+
+.board button {
+  margin: 10px 5px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #673ab7;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.board button:hover {
+  background: #512da8;
+  transform: scale(1.05);
+}

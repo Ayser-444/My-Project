@@ -1,0 +1,95 @@
+/* Calc.css */
+ /* Page background */
+
+
+ .calc {
+  width: 280px;
+  margin: 40px auto;
+  background: #1e1e2f;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+  font-family: Arial, sans-serif;
+}
+
+.display {
+  background: #2d2d44;
+  color: #fff;
+  font-size: 2rem;
+  padding: 20px;
+  text-align: right;
+  min-height: 60px;
+  word-wrap: break-word;
+  border-bottom: 2px solid #444;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 15px;
+}
+
+.buttons button {
+  padding: 18px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #3a3a5e;
+  color: #fff;
+  transition: 0.2s ease;
+}
+
+.buttons button:hover {
+  background: #4e4e7d;
+  transform: scale(1.05);
+}
+
+.buttons button:active {
+  background: #272745;
+  transform: scale(0.95);
+}
+
+.buttons button:nth-child(odd) {
+  background: #31314d;
+}
+
+.buttons button:nth-child(odd):hover {
+  background: #47476a;
+}
+
+.ayser button{
+ 
+ 
+  background: #d64550;
+  color: #fff;
+  padding: 12px;
+  border-radius: 20px;
+  color: white;
+  border: 0;
+}
+
+.ayser{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 10vh;
+}
+
+.buttons button:last-child:hover {
+  background: #b7323c;
+}
+
+
+.calchome{
+  background-color:#b7323c;
+  padding: 12px;
+  border-radius: 20px;
+  color: white;
+  border: 0;
+  
+
+}
+
+/* .ayser */

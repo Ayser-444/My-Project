@@ -1,24 +1,38 @@
-import logo from './logo.svg';
-import './App.css';
+  // cd aneluc heto router dom qashelu hamar - npm i react-router-dom
+import { Route, Routes } from "react-router-dom";
+
+import Profile from "./pages/Profile/Profile.js";
+import SignUp from "./pages/signup/signup.js";
+import Calc from "./pages/Calc/Calc.js"
+import Exp from "./pages/Exp/Exp.js"
+import Todo from "./pages/Todo/Todo.js"
+import XO from "./pages/XO/XO.js"
+import Signin from "./pages/Signin/Signin.js";
+import Start from "./pages/Start/Start.js"
+
+
+
+
 
 function App() {
+  
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+   
+      <div>
+        <Routes>
+          <Route path="/Signup" element={<SignUp />} />
+          <Route path="/profile" element={<Profile />} />
+          <Route path="/Calc" element={<Calc/>} />
+          <Route path="/Exp" element={<Exp/>} />
+          <Route path="/Todo" element={<Todo/>} />
+          <Route path="/XO" element={<XO/>} />
+          <Route path="/Signin" element={<Signin/>} />
+          <Route path="/" element={<Start/>} />
+
+          
+        </Routes>
+      </div>
+   
   );
 }
 

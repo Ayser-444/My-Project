@@ -1,0 +1,65 @@
+.Signin {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #232526, #414345);
+    font-family: Arial, sans-serif;
+    padding: 20px;
+  }
+  
+  .Signin input {
+    width: 280px;
+    padding: 12px 15px;
+    margin: 8px 0;
+    border: 2px solid #4facfe;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+    background: #1e1e1e;
+    color: white;
+    transition: 0.3s ease;
+  }
+  
+  .Signin input:focus {
+    border-color: #43e97b;
+    box-shadow: 0 0 8px #43e97b;
+  }
+  
+  .Signin button {
+    width: 280px;
+    padding: 12px;
+    margin: 10px 0;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.3s ease;
+  }
+  
+  /* Sign in button */
+  #But {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+  
+  #But:hover {
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+    transform: scale(1.05);
+  }
+  
+  /* Go to first page button */
+  #But2 {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+  
+  #But2:hover {
+    background: linear-gradient(135deg, #ff6a00, #ee0979);
+    transform: scale(1.05);
+  }
+  
